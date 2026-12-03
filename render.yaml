@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: parentcontrol-sync
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 server.py
+    envVars:
+      - key: PORT
+        value: 10000
+
+
+
+
+
+
+
+
+
+
