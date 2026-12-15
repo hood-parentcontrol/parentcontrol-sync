@@ -29,7 +29,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
-DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync.db")
+DB = os.environ.get("SYNC_DB") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync.db")
 PORT = int(os.environ.get("PORT", "8000"))
 
 def db():
