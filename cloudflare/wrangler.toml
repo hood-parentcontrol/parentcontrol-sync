@@ -1,0 +1,9 @@
+name = "parentcontrol-sync"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "parentcontrol-sync-db"
+# database_id is filled in by Cloudflare when the database is created;
+# deploying from the dashboard does not need this file at all.
